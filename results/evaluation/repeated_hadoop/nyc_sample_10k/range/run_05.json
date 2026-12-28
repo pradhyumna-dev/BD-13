@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 5,
+  "platform": "hadoop",
+  "dataset": "data/real_world/nyc_taxi/processed/nyc_sample_10k",
+  "strategy": "RANGE",
+  "execution_time_seconds": 22.312,
+  "wall_time_seconds": 26.19866933800222,
+  "expected_output_records": 2266944,
+  "actual_output_records": 2266944,
+  "correctness": true,
+  "shuffle_bytes": 389232,
+  "spilled_records": 40000,
+  "cpu_time_ms": 11690,
+  "input_records": 40002,
+  "hdfs_output": "/bd13/nyc_sample_10k/results/repeated_hadoop/nyc_sample_10k/range/measured_05",
+  "log_file": "results/evaluation/repeated_hadoop/nyc_sample_10k/range/measured_05.log"
+}

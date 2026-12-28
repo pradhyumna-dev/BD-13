@@ -1,0 +1,88 @@
+{
+  "platform": "spark",
+  "dataset": "data/test_moderate",
+  "input": {
+    "records_a": 5000,
+    "records_b": 5000,
+    "bytes_a": 78356,
+    "bytes_b": 78308,
+    "distinct_keys": 100,
+    "heavy_keys": [
+      "K00000",
+      "K00001",
+      "K00002",
+      "K00003",
+      "K00004",
+      "K00005",
+      "K00006",
+      "K00007"
+    ],
+    "heavy_key_count": 8,
+    "heavy_b_records": 1202,
+    "join_output_pairs": 371380
+  },
+  "settings": {
+    "input_dir": "data/test_moderate",
+    "platform": "spark",
+    "partitions": 4,
+    "salt_buckets": 4,
+    "heavy_threshold": 2.0,
+    "workers": 1,
+    "range_max_keys": 100
+  },
+  "models": {
+    "communication": "Estimated logical data-transfer bytes",
+    "computation": "Input records + replicated B records + join output pairs",
+    "imbalance": "Maximum modeled partition workload / average workload"
+  },
+  "strategies": {
+    "BROADCAST": {
+      "estimated_communication_bytes": 78308,
+      "replicated_b_records": 0,
+      "computation_proxy": 381380,
+      "estimated_imbalance_ratio": 1.033,
+      "partition_workloads": [
+        95034.0,
+        97199.0,
+        92421.0,
+        91726.0
+      ]
+    },
+    "SALTING": {
+      "estimated_communication_bytes": 213103,
+      "replicated_b_records": 3606,
+      "computation_proxy": 384986,
+      "estimated_imbalance_ratio": 1.0425,
+      "partition_workloads": [
+        91565.0,
+        96793.0,
+        92495.0,
+        90527.0
+      ]
+    },
+    "RANGE": {
+      "estimated_communication_bytes": 156664,
+      "replicated_b_records": 0,
+      "computation_proxy": 381380,
+      "estimated_imbalance_ratio": 2.9305,
+      "partition_workloads": [
+        272084.0,
+        50208.0,
+        29819.0,
+        19269.0
+      ]
+    },
+    "HYBRID": {
+      "estimated_communication_bytes": 213103,
+      "replicated_b_records": 3606,
+      "computation_proxy": 384986,
+      "estimated_imbalance_ratio": 1.0425,
+      "partition_workloads": [
+        91565.0,
+        96793.0,
+        92495.0,
+        90527.0
+      ]
+    }
+  }
+}

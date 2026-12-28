@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 5,
+  "platform": "hadoop",
+  "dataset": "data/test_moderate",
+  "strategy": "SALTING",
+  "execution_time_seconds": 27.416,
+  "wall_time_seconds": 29.552813497000898,
+  "expected_output_records": 371380,
+  "actual_output_records": 371380,
+  "correctness": true,
+  "shuffle_bytes": 566636,
+  "spilled_records": 50000,
+  "cpu_time_ms": 12810,
+  "input_records": 35002,
+  "hdfs_output": "/bd13/moderate/results/repeated_hadoop/test_moderate/salting/measured_05",
+  "log_file": "results/evaluation/repeated_hadoop/test_moderate/salting/measured_05.log"
+}

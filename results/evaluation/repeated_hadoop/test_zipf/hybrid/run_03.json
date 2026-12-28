@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 3,
+  "platform": "hadoop",
+  "dataset": "data/test_zipf",
+  "strategy": "HYBRID",
+  "execution_time_seconds": 30.76,
+  "wall_time_seconds": 32.90360787700047,
+  "expected_output_records": 2676225,
+  "actual_output_records": 2676225,
+  "correctness": true,
+  "shuffle_bytes": 447590,
+  "spilled_records": 39488,
+  "cpu_time_ms": 18600,
+  "input_records": 29746,
+  "hdfs_output": "/bd13/zipf/results/repeated_hadoop/test_zipf/hybrid/measured_03",
+  "log_file": "results/evaluation/repeated_hadoop/test_zipf/hybrid/measured_03.log"
+}

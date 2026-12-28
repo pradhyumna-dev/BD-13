@@ -1,0 +1,108 @@
+{
+    "table_A.csv": {
+        "file": "table_A.csv",
+        "total_records": 100000,
+        "distinct_keys": 1000,
+        "average_frequency": 100.0,
+        "maximum_frequency": 23197,
+        "maximum_to_average_ratio": 231.97,
+        "standard_deviation": 853.6239,
+        "coefficient_of_variation": 8.5362,
+        "most_frequent_key": "K00000",
+        "top_10_keys": [
+            {
+                "key": "K00000",
+                "frequency": 23197
+            },
+            {
+                "key": "K00001",
+                "frequency": 9895
+            },
+            {
+                "key": "K00002",
+                "frequency": 6125
+            },
+            {
+                "key": "K00003",
+                "frequency": 4432
+            },
+            {
+                "key": "K00004",
+                "frequency": 3295
+            },
+            {
+                "key": "K00005",
+                "frequency": 2702
+            },
+            {
+                "key": "K00006",
+                "frequency": 2215
+            },
+            {
+                "key": "K00007",
+                "frequency": 1851
+            },
+            {
+                "key": "K00008",
+                "frequency": 1672
+            },
+            {
+                "key": "K00009",
+                "frequency": 1412
+            }
+        ]
+    },
+    "table_B.csv": {
+        "file": "table_B.csv",
+        "total_records": 100000,
+        "distinct_keys": 1000,
+        "average_frequency": 100.0,
+        "maximum_frequency": 23221,
+        "maximum_to_average_ratio": 232.21,
+        "standard_deviation": 856.9275,
+        "coefficient_of_variation": 8.5693,
+        "most_frequent_key": "K00000",
+        "top_10_keys": [
+            {
+                "key": "K00000",
+                "frequency": 23221
+            },
+            {
+                "key": "K00001",
+                "frequency": 10048
+            },
+            {
+                "key": "K00002",
+                "frequency": 6284
+            },
+            {
+                "key": "K00003",
+                "frequency": 4342
+            },
+            {
+                "key": "K00004",
+                "frequency": 3335
+            },
+            {
+                "key": "K00005",
+                "frequency": 2680
+            },
+            {
+                "key": "K00006",
+                "frequency": 2317
+            },
+            {
+                "key": "K00007",
+                "frequency": 1831
+            },
+            {
+                "key": "K00008",
+                "frequency": 1621
+            },
+            {
+                "key": "K00009",
+                "frequency": 1404
+            }
+        ]
+    }
+}

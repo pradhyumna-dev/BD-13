@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 5,
+  "platform": "hadoop",
+  "dataset": "data/test_moderate",
+  "strategy": "HYBRID",
+  "execution_time_seconds": 29.172,
+  "wall_time_seconds": 31.31781073899765,
+  "expected_output_records": 371380,
+  "actual_output_records": 371380,
+  "correctness": true,
+  "shuffle_bytes": 305996,
+  "spilled_records": 27002,
+  "cpu_time_ms": 12070,
+  "input_records": 23503,
+  "hdfs_output": "/bd13/moderate/results/repeated_hadoop/test_moderate/hybrid/measured_05",
+  "log_file": "results/evaluation/repeated_hadoop/test_moderate/hybrid/measured_05.log"
+}

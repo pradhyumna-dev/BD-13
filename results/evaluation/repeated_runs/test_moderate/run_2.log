@@ -1,0 +1,32 @@
+
+Identified heavy keys: 8
+
+Standard join count: 371,380
+Standard join time: 0.70 seconds
+
+--- Strategy Results ---
+BROADCAST: count=371,380, time=0.40s, correctness=PASS
+SALTING: count=371,380, time=1.83s, correctness=PASS
+RANGE: count=371,380, time=3.34s, correctness=PASS
+HYBRID: count=371,380, time=1.92s, correctness=PASS
+
+Spark event logs: results/spark-events/test_moderate
+Saved Spark measurements with metrics: results/measurements/test_moderate_spark.json
+BROADCAST: shuffle=59 bytes, memory spill=0 bytes, disk spill=0 bytes, stages=3
+SALTING: shuffle=93,206 bytes, memory spill=0 bytes, disk spill=0 bytes, stages=10
+RANGE: shuffle=182,803 bytes, memory spill=0 bytes, disk spill=0 bytes, stages=14
+HYBRID: shuffle=88,488 bytes, memory spill=0 bytes, disk spill=0 bytes, stages=10
+
+26/12/22 10:54:13 WARN Utils: Your hostname, pradhyu resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/22 10:54:14 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/22 10:54:14 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+[Stage 39:>                                                         (0 + 4) / 4]
+
+                                                                                
+
+[Stage 47:===========================================>              (3 + 1) / 4]
+
+                                                                                

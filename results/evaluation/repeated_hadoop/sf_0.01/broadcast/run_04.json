@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 4,
+  "platform": "hadoop",
+  "dataset": "data/tpch/processed/sf_0.01",
+  "strategy": "BROADCAST",
+  "execution_time_seconds": 10.94,
+  "wall_time_seconds": 15.037199797000085,
+  "expected_output_records": 60175,
+  "actual_output_records": 60175,
+  "correctness": true,
+  "shuffle_bytes": null,
+  "spilled_records": 0,
+  "cpu_time_ms": 1940,
+  "input_records": 15001,
+  "hdfs_output": "/bd13/tpch_sf_0.01/results/repeated_hadoop/sf_0.01/broadcast/measured_04",
+  "log_file": "results/evaluation/repeated_hadoop/sf_0.01/broadcast/measured_04.log"
+}

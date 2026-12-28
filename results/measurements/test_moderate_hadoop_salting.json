@@ -1,0 +1,13 @@
+{
+  "platform": "hadoop",
+  "dataset": "data/test_moderate",
+  "strategy": "SALTING",
+  "execution_time_seconds": 28.321,
+  "expected_output_records": 371380,
+  "actual_output_records": 371380,
+  "correctness": true,
+  "shuffle_bytes": 566636,
+  "spilled_records": 50000,
+  "cpu_time_ms": 12830,
+  "input_records": 10002
+}

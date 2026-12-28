@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 1,
+  "platform": "hadoop",
+  "dataset": "data/test_moderate",
+  "strategy": "RANGE",
+  "execution_time_seconds": 28.135,
+  "wall_time_seconds": 30.39318134700079,
+  "expected_output_records": 371380,
+  "actual_output_records": 371380,
+  "correctness": true,
+  "shuffle_bytes": 226712,
+  "spilled_records": 20000,
+  "cpu_time_ms": 12190,
+  "input_records": 20002,
+  "hdfs_output": "/bd13/moderate/results/repeated_hadoop/test_moderate/range/measured_01",
+  "log_file": "results/evaluation/repeated_hadoop/test_moderate/range/measured_01.log"
+}

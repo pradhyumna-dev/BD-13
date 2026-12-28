@@ -1,0 +1,13 @@
+{
+  "platform": "hadoop",
+  "dataset": "data/test_moderate",
+  "strategy": "RANGE",
+  "execution_time_seconds": 29.396,
+  "expected_output_records": 371380,
+  "actual_output_records": 371380,
+  "correctness": true,
+  "shuffle_bytes": 226712,
+  "spilled_records": 20000,
+  "cpu_time_ms": 9850,
+  "input_records": 10002
+}

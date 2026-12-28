@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 2,
+  "platform": "hadoop",
+  "dataset": "data/tpch/processed/sf_0.01",
+  "strategy": "RANGE",
+  "execution_time_seconds": 21.229,
+  "wall_time_seconds": 25.430792925999867,
+  "expected_output_records": 60175,
+  "actual_output_records": 60175,
+  "correctness": true,
+  "shuffle_bytes": 2317443,
+  "spilled_records": 150350,
+  "cpu_time_ms": 10370,
+  "input_records": 150352,
+  "hdfs_output": "/bd13/tpch_sf_0.01/results/repeated_hadoop/sf_0.01/range/measured_02",
+  "log_file": "results/evaluation/repeated_hadoop/sf_0.01/range/measured_02.log"
+}

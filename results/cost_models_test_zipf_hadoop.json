@@ -1,0 +1,89 @@
+{
+  "platform": "hadoop",
+  "dataset": "data/test_zipf",
+  "input": {
+    "records_a": 5000,
+    "records_b": 5000,
+    "bytes_a": 78356,
+    "bytes_b": 78308,
+    "distinct_keys": 100,
+    "heavy_keys": [
+      "K00000",
+      "K00001",
+      "K00002",
+      "K00003",
+      "K00004",
+      "K00005",
+      "K00006",
+      "K00007",
+      "K00008"
+    ],
+    "heavy_key_count": 9,
+    "heavy_b_records": 3346,
+    "join_output_pairs": 2676225
+  },
+  "settings": {
+    "input_dir": "data/test_zipf",
+    "platform": "hadoop",
+    "partitions": 4,
+    "salt_buckets": 4,
+    "heavy_threshold": 2.0,
+    "workers": 1,
+    "range_max_keys": 1000
+  },
+  "models": {
+    "communication": "Estimated logical data-transfer bytes",
+    "computation": "Input records + replicated B records + join output pairs",
+    "imbalance": "Maximum modeled partition workload / average workload"
+  },
+  "strategies": {
+    "BROADCAST": {
+      "estimated_communication_bytes": 78308,
+      "replicated_b_records": 0,
+      "computation_proxy": 2686225,
+      "estimated_imbalance_ratio": 1.0282,
+      "partition_workloads": [
+        682645.0,
+        689200.0,
+        641754.0,
+        667626.0
+      ]
+    },
+    "SALTING": {
+      "estimated_communication_bytes": 391588,
+      "replicated_b_records": 15000,
+      "computation_proxy": 2701225,
+      "estimated_imbalance_ratio": 1.0,
+      "partition_workloads": [
+        669056.25,
+        669056.25,
+        669056.25,
+        669056.25
+      ]
+    },
+    "RANGE": {
+      "estimated_communication_bytes": 156664,
+      "replicated_b_records": 0,
+      "computation_proxy": 2686225,
+      "estimated_imbalance_ratio": 4.0,
+      "partition_workloads": [
+        2676225.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "HYBRID": {
+      "estimated_communication_bytes": 313939,
+      "replicated_b_records": 10038,
+      "computation_proxy": 2696263,
+      "estimated_imbalance_ratio": 1.009,
+      "partition_workloads": [
+        669625.25,
+        667133.25,
+        675051.25,
+        664415.25
+      ]
+    }
+  }
+}

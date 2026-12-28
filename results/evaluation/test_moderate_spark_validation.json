@@ -1,0 +1,95 @@
+{
+  "platform": "spark",
+  "dataset": "test_moderate",
+  "measured_runs": 5,
+  "warmup_runs": 1,
+  "strategies": {
+    "BROADCAST": {
+      "predicted_logical_communication_bytes": 78308,
+      "observed_mean_shuffle_bytes": 59,
+      "mean_execution_time_seconds": 0.4318,
+      "median_execution_time_seconds": 0.4349,
+      "execution_time_stddev_seconds": 0.0298,
+      "min_execution_time_seconds": 0.4002,
+      "max_execution_time_seconds": 0.4771,
+      "measured_runs": 5,
+      "correctness_all_runs": true,
+      "output_records": null,
+      "mean_spill_metric": 0,
+      "spill_metric_type": "memory_plus_disk_spilled_bytes",
+      "predicted_imbalance_ratio": 1.033,
+      "computation_proxy": 381380
+    },
+    "SALTING": {
+      "predicted_logical_communication_bytes": 213103,
+      "observed_mean_shuffle_bytes": 93206,
+      "mean_execution_time_seconds": 1.8911,
+      "median_execution_time_seconds": 1.912,
+      "execution_time_stddev_seconds": 0.0453,
+      "min_execution_time_seconds": 1.8298,
+      "max_execution_time_seconds": 1.9343,
+      "measured_runs": 5,
+      "correctness_all_runs": true,
+      "output_records": null,
+      "mean_spill_metric": 0,
+      "spill_metric_type": "memory_plus_disk_spilled_bytes",
+      "predicted_imbalance_ratio": 1.0425,
+      "computation_proxy": 384986
+    },
+    "RANGE": {
+      "predicted_logical_communication_bytes": 156664,
+      "observed_mean_shuffle_bytes": 182803,
+      "mean_execution_time_seconds": 3.5195,
+      "median_execution_time_seconds": 3.5321,
+      "execution_time_stddev_seconds": 0.1117,
+      "min_execution_time_seconds": 3.3414,
+      "max_execution_time_seconds": 3.6487,
+      "measured_runs": 5,
+      "correctness_all_runs": true,
+      "output_records": null,
+      "mean_spill_metric": 0,
+      "spill_metric_type": "memory_plus_disk_spilled_bytes",
+      "predicted_imbalance_ratio": 2.9305,
+      "computation_proxy": 381380
+    },
+    "HYBRID": {
+      "predicted_logical_communication_bytes": 213103,
+      "observed_mean_shuffle_bytes": 88488,
+      "mean_execution_time_seconds": 1.9723,
+      "median_execution_time_seconds": 1.9709,
+      "execution_time_stddev_seconds": 0.0739,
+      "min_execution_time_seconds": 1.8866,
+      "max_execution_time_seconds": 2.0697,
+      "measured_runs": 5,
+      "correctness_all_runs": true,
+      "output_records": null,
+      "mean_spill_metric": 0,
+      "spill_metric_type": "memory_plus_disk_spilled_bytes",
+      "predicted_imbalance_ratio": 1.0425,
+      "computation_proxy": 384986
+    }
+  },
+  "selector_choice": "BROADCAST",
+  "fastest_observed_strategy": "BROADCAST",
+  "selector_agreement": true,
+  "selector_runtime_regret_percent": 0.0,
+  "runtime_ranking": [
+    "BROADCAST",
+    "SALTING",
+    "HYBRID",
+    "RANGE"
+  ],
+  "standard_join": {
+    "execution_time_seconds": {
+      "runs": 5,
+      "mean": 0.6906,
+      "median": 0.7029,
+      "std_dev": 0.0557,
+      "min": 0.6108,
+      "max": 0.7504
+    }
+  },
+  "communication_comparison": "Separate reporting only; logical payload estimates and physical shuffle bytes are not directly comparable.",
+  "imbalance_validation": "Predicted only; actual partition loads not collected.",
+  "benchmark_status": "Repeated local measurements"
+}

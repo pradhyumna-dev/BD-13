@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 3,
+  "platform": "hadoop",
+  "dataset": "data/test_zipf",
+  "strategy": "BROADCAST",
+  "execution_time_seconds": 18.078,
+  "wall_time_seconds": 20.25682849399891,
+  "expected_output_records": 2676225,
+  "actual_output_records": 2676225,
+  "correctness": true,
+  "shuffle_bytes": null,
+  "spilled_records": 0,
+  "cpu_time_ms": 4590,
+  "input_records": 5001,
+  "hdfs_output": "/bd13/zipf/results/repeated_hadoop/test_zipf/broadcast/measured_03",
+  "log_file": "results/evaluation/repeated_hadoop/test_zipf/broadcast/measured_03.log"
+}

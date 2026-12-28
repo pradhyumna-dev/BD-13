@@ -1,0 +1,79 @@
+{
+  "platform": "spark",
+  "dataset": "data/tpch/processed/sf_0.01",
+  "input": {
+    "records_a": 15000,
+    "records_b": 60175,
+    "bytes_a": 366578,
+    "bytes_b": 1424592,
+    "distinct_keys": 15000,
+    "heavy_keys": [],
+    "heavy_key_count": 0,
+    "heavy_b_records": 0,
+    "join_output_pairs": 60175
+  },
+  "settings": {
+    "input_dir": "data/tpch/processed/sf_0.01",
+    "platform": "spark",
+    "partitions": 4,
+    "salt_buckets": 4,
+    "heavy_threshold": 2.0,
+    "workers": 1,
+    "range_max_keys": 60001
+  },
+  "models": {
+    "communication": "Estimated logical data-transfer bytes",
+    "computation": "Input records + replicated B records + join output pairs",
+    "imbalance": "Maximum modeled partition workload / average workload"
+  },
+  "strategies": {
+    "BROADCAST": {
+      "estimated_communication_bytes": 1424592,
+      "replicated_b_records": 0,
+      "computation_proxy": 135350,
+      "estimated_imbalance_ratio": 1.0069,
+      "partition_workloads": [
+        18807.0,
+        18709.0,
+        18735.0,
+        18924.0
+      ]
+    },
+    "SALTING": {
+      "estimated_communication_bytes": 1791170,
+      "replicated_b_records": 0,
+      "computation_proxy": 135350,
+      "estimated_imbalance_ratio": 1.0133,
+      "partition_workloads": [
+        14999.0,
+        14994.0,
+        14938.0,
+        15244.0
+      ]
+    },
+    "RANGE": {
+      "estimated_communication_bytes": 1791170,
+      "replicated_b_records": 0,
+      "computation_proxy": 135350,
+      "estimated_imbalance_ratio": 1.0076,
+      "partition_workloads": [
+        15051.0,
+        15158.0,
+        14993.0,
+        14973.0
+      ]
+    },
+    "HYBRID": {
+      "estimated_communication_bytes": 1791170,
+      "replicated_b_records": 0,
+      "computation_proxy": 135350,
+      "estimated_imbalance_ratio": 1.0133,
+      "partition_workloads": [
+        14999.0,
+        14994.0,
+        14938.0,
+        15244.0
+      ]
+    }
+  }
+}

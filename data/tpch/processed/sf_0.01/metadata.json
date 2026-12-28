@@ -1,0 +1,106 @@
+{
+    "dataset": "TPC-H",
+    "scale_factor": 0.01,
+    "source_tables": [
+        "ORDERS",
+        "LINEITEM"
+    ],
+    "join_relationship": "ORDERS.O_ORDERKEY = LINEITEM.L_ORDERKEY",
+    "table_A": {
+        "records": 15000,
+        "distinct_keys": 15000,
+        "top_10_keys": [
+            [
+                "1",
+                1
+            ],
+            [
+                "2",
+                1
+            ],
+            [
+                "3",
+                1
+            ],
+            [
+                "4",
+                1
+            ],
+            [
+                "5",
+                1
+            ],
+            [
+                "6",
+                1
+            ],
+            [
+                "7",
+                1
+            ],
+            [
+                "32",
+                1
+            ],
+            [
+                "33",
+                1
+            ],
+            [
+                "34",
+                1
+            ]
+        ]
+    },
+    "table_B": {
+        "records": 60175,
+        "distinct_keys": 15000,
+        "top_10_keys": [
+            [
+                "7",
+                7
+            ],
+            [
+                "68",
+                7
+            ],
+            [
+                "129",
+                7
+            ],
+            [
+                "164",
+                7
+            ],
+            [
+                "194",
+                7
+            ],
+            [
+                "225",
+                7
+            ],
+            [
+                "226",
+                7
+            ],
+            [
+                "322",
+                7
+            ],
+            [
+                "326",
+                7
+            ],
+            [
+                "354",
+                7
+            ]
+        ]
+    },
+    "expected_join_output": 60175,
+    "conversion": {
+        "table_A": "O_ORDERKEY -> join_key, O_TOTALPRICE -> value",
+        "table_B": "L_ORDERKEY -> join_key, L_EXTENDEDPRICE -> value"
+    }
+}

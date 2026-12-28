@@ -1,0 +1,13 @@
+{
+  "platform": "hadoop",
+  "dataset": "data/test_moderate",
+  "strategy": "HYBRID",
+  "execution_time_seconds": 24.992,
+  "expected_output_records": 371380,
+  "actual_output_records": 371380,
+  "correctness": true,
+  "shuffle_bytes": 308393,
+  "spilled_records": 27212,
+  "cpu_time_ms": 8310,
+  "input_records": 10002
+}

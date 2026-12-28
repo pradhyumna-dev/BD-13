@@ -1,0 +1,117 @@
+{
+  "platform": "hadoop",
+  "dataset": "data/real_world/nyc_taxi/processed/nyc_sample_10k",
+  "input": {
+    "records_a": 10000,
+    "records_b": 10000,
+    "bytes_a": 124890,
+    "bytes_b": 124294,
+    "distinct_keys": 212,
+    "heavy_keys": [
+      "100",
+      "107",
+      "113",
+      "114",
+      "132",
+      "137",
+      "138",
+      "140",
+      "141",
+      "142",
+      "143",
+      "161",
+      "162",
+      "163",
+      "164",
+      "170",
+      "186",
+      "229",
+      "230",
+      "231",
+      "233",
+      "234",
+      "236",
+      "237",
+      "238",
+      "239",
+      "246",
+      "249",
+      "262",
+      "263",
+      "43",
+      "48",
+      "50",
+      "68",
+      "75",
+      "79",
+      "90"
+    ],
+    "heavy_key_count": 37,
+    "heavy_b_records": 7993,
+    "join_output_pairs": 2266944
+  },
+  "settings": {
+    "input_dir": "data/real_world/nyc_taxi/processed/nyc_sample_10k",
+    "platform": "hadoop",
+    "partitions": 4,
+    "salt_buckets": 4,
+    "heavy_threshold": 2.0,
+    "workers": 4,
+    "range_max_keys": 266
+  },
+  "models": {
+    "communication": "Estimated logical data-transfer bytes",
+    "computation": "Input records + replicated B records + join output pairs",
+    "imbalance": "Maximum modeled partition workload / average workload"
+  },
+  "strategies": {
+    "BROADCAST": {
+      "estimated_communication_bytes": 497176,
+      "replicated_b_records": 30000,
+      "computation_proxy": 2316944,
+      "estimated_imbalance_ratio": 1.0125,
+      "partition_workloads": [
+        571455.0,
+        559189.0,
+        569949.0,
+        576351.0
+      ]
+    },
+    "SALTING": {
+      "estimated_communication_bytes": 622066,
+      "replicated_b_records": 30000,
+      "computation_proxy": 2316944,
+      "estimated_imbalance_ratio": 1.0,
+      "partition_workloads": [
+        566736.0,
+        566736.0,
+        566736.0,
+        566736.0
+      ]
+    },
+    "RANGE": {
+      "estimated_communication_bytes": 249184,
+      "replicated_b_records": 0,
+      "computation_proxy": 2286944,
+      "estimated_imbalance_ratio": 1.6738,
+      "partition_workloads": [
+        92689.0,
+        278352.0,
+        947314.0,
+        948589.0
+      ]
+    },
+    "HYBRID": {
+      "estimated_communication_bytes": 548197,
+      "replicated_b_records": 23979,
+      "computation_proxy": 2310923,
+      "estimated_imbalance_ratio": 1.0289,
+      "partition_workloads": [
+        563910.5,
+        583093.5,
+        564585.5,
+        555354.5
+      ]
+    }
+  }
+}

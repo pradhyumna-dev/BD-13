@@ -1,0 +1,159 @@
+{
+  "platform": "spark",
+  "dataset": "data/test_zipf",
+  "warmup_runs": 1,
+  "measured_runs": 5,
+  "strategies": {
+    "BROADCAST": {
+      "execution_time_seconds": {
+        "runs": 5,
+        "mean": 0.4769,
+        "median": 0.4785,
+        "std_dev": 0.0129,
+        "min": 0.46,
+        "max": 0.4903
+      },
+      "correctness_all_runs": true,
+      "shuffle_write_bytes": {
+        "runs": 5,
+        "mean": 59,
+        "median": 59,
+        "std_dev": 0.0,
+        "min": 59,
+        "max": 59
+      },
+      "memory_spilled_bytes": {
+        "runs": 5,
+        "mean": 0,
+        "median": 0,
+        "std_dev": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "disk_spilled_bytes": {
+        "runs": 5,
+        "mean": 0,
+        "median": 0,
+        "std_dev": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "SALTING": {
+      "execution_time_seconds": {
+        "runs": 5,
+        "mean": 1.9707,
+        "median": 1.9185,
+        "std_dev": 0.1858,
+        "min": 1.8147,
+        "max": 2.2764
+      },
+      "correctness_all_runs": true,
+      "shuffle_write_bytes": {
+        "runs": 5,
+        "mean": 85167,
+        "median": 85167,
+        "std_dev": 0.0,
+        "min": 85167,
+        "max": 85167
+      },
+      "memory_spilled_bytes": {
+        "runs": 5,
+        "mean": 0,
+        "median": 0,
+        "std_dev": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "disk_spilled_bytes": {
+        "runs": 5,
+        "mean": 0,
+        "median": 0,
+        "std_dev": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "RANGE": {
+      "execution_time_seconds": {
+        "runs": 5,
+        "mean": 8.8175,
+        "median": 8.8094,
+        "std_dev": 0.4484,
+        "min": 8.4314,
+        "max": 9.5427
+      },
+      "correctness_all_runs": true,
+      "shuffle_write_bytes": {
+        "runs": 5,
+        "mean": 176126,
+        "median": 176126,
+        "std_dev": 0.0,
+        "min": 176126,
+        "max": 176126
+      },
+      "memory_spilled_bytes": {
+        "runs": 5,
+        "mean": 0,
+        "median": 0,
+        "std_dev": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "disk_spilled_bytes": {
+        "runs": 5,
+        "mean": 0,
+        "median": 0,
+        "std_dev": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "HYBRID": {
+      "execution_time_seconds": {
+        "runs": 5,
+        "mean": 2.0761,
+        "median": 2.0553,
+        "std_dev": 0.2818,
+        "min": 1.7997,
+        "max": 2.4986
+      },
+      "correctness_all_runs": true,
+      "shuffle_write_bytes": {
+        "runs": 5,
+        "mean": 81110,
+        "median": 81110,
+        "std_dev": 0.0,
+        "min": 81110,
+        "max": 81110
+      },
+      "memory_spilled_bytes": {
+        "runs": 5,
+        "mean": 0,
+        "median": 0,
+        "std_dev": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "disk_spilled_bytes": {
+        "runs": 5,
+        "mean": 0,
+        "median": 0,
+        "std_dev": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    }
+  },
+  "standard_join": {
+    "execution_time_seconds": {
+      "runs": 5,
+      "mean": 0.8382,
+      "median": 0.8344,
+      "std_dev": 0.0563,
+      "min": 0.7646,
+      "max": 0.9214
+    }
+  },
+  "all_correct": true
+}

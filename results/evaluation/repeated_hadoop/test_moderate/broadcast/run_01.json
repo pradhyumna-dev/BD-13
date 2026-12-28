@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 1,
+  "platform": "hadoop",
+  "dataset": "data/test_moderate",
+  "strategy": "BROADCAST",
+  "execution_time_seconds": 14.985,
+  "wall_time_seconds": 17.158406276001188,
+  "expected_output_records": 371380,
+  "actual_output_records": 371380,
+  "correctness": true,
+  "shuffle_bytes": null,
+  "spilled_records": 0,
+  "cpu_time_ms": 2100,
+  "input_records": 5001,
+  "hdfs_output": "/bd13/moderate/results/repeated_hadoop/test_moderate/broadcast/measured_01",
+  "log_file": "results/evaluation/repeated_hadoop/test_moderate/broadcast/measured_01.log"
+}

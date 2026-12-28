@@ -1,0 +1,108 @@
+{
+    "table_A.csv": {
+        "file": "table_A.csv",
+        "total_records": 15000,
+        "distinct_keys": 15000,
+        "average_frequency": 1.0,
+        "maximum_frequency": 1,
+        "maximum_to_average_ratio": 1.0,
+        "standard_deviation": 0.0,
+        "coefficient_of_variation": 0.0,
+        "most_frequent_key": "1",
+        "top_10_keys": [
+            {
+                "key": "1",
+                "frequency": 1
+            },
+            {
+                "key": "2",
+                "frequency": 1
+            },
+            {
+                "key": "3",
+                "frequency": 1
+            },
+            {
+                "key": "4",
+                "frequency": 1
+            },
+            {
+                "key": "5",
+                "frequency": 1
+            },
+            {
+                "key": "6",
+                "frequency": 1
+            },
+            {
+                "key": "7",
+                "frequency": 1
+            },
+            {
+                "key": "32",
+                "frequency": 1
+            },
+            {
+                "key": "33",
+                "frequency": 1
+            },
+            {
+                "key": "34",
+                "frequency": 1
+            }
+        ]
+    },
+    "table_B.csv": {
+        "file": "table_B.csv",
+        "total_records": 60175,
+        "distinct_keys": 15000,
+        "average_frequency": 4.0117,
+        "maximum_frequency": 7,
+        "maximum_to_average_ratio": 1.7449,
+        "standard_deviation": 1.9998,
+        "coefficient_of_variation": 0.4985,
+        "most_frequent_key": "7",
+        "top_10_keys": [
+            {
+                "key": "7",
+                "frequency": 7
+            },
+            {
+                "key": "68",
+                "frequency": 7
+            },
+            {
+                "key": "129",
+                "frequency": 7
+            },
+            {
+                "key": "164",
+                "frequency": 7
+            },
+            {
+                "key": "194",
+                "frequency": 7
+            },
+            {
+                "key": "225",
+                "frequency": 7
+            },
+            {
+                "key": "226",
+                "frequency": 7
+            },
+            {
+                "key": "322",
+                "frequency": 7
+            },
+            {
+                "key": "326",
+                "frequency": 7
+            },
+            {
+                "key": "354",
+                "frequency": 7
+            }
+        ]
+    }
+}

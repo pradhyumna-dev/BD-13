@@ -1,0 +1,34 @@
+
+Identified heavy keys: 37
+
+Standard join count: 2,266,944
+Standard join time: 0.81 seconds
+
+--- Strategy Results ---
+BROADCAST: count=2,266,944, time=0.43s, correctness=PASS
+SALTING: count=2,266,944, time=2.01s, correctness=PASS
+RANGE: count=2,266,944, time=5.74s, correctness=PASS
+HYBRID: count=2,266,944, time=2.01s, correctness=PASS
+
+Spark event logs: results/spark-events/nyc_sample_10k
+Saved Spark measurements with metrics: results/measurements/nyc_sample_10k_spark.json
+BROADCAST: shuffle=59 bytes, memory spill=0 bytes, disk spill=0 bytes, stages=3
+SALTING: shuffle=190,891 bytes, memory spill=0 bytes, disk spill=0 bytes, stages=10
+RANGE: shuffle=333,565 bytes, memory spill=0 bytes, disk spill=0 bytes, stages=14
+HYBRID: shuffle=185,252 bytes, memory spill=0 bytes, disk spill=0 bytes, stages=10
+
+26/12/23 18:23:05 WARN Utils: Your hostname, pradhyu resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/23 18:23:05 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/23 18:23:06 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+[Stage 47:>                                                         (0 + 4) / 4]
+
+[Stage 47:==============>                                           (1 + 3) / 4]
+
+[Stage 47:=============================>                            (2 + 2) / 4]
+
+[Stage 47:===========================================>              (3 + 1) / 4]
+
+                                                                                

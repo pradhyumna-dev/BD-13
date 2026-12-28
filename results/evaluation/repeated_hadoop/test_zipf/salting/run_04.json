@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 4,
+  "platform": "hadoop",
+  "dataset": "data/test_zipf",
+  "strategy": "SALTING",
+  "execution_time_seconds": 32.209,
+  "wall_time_seconds": 34.38404040500245,
+  "expected_output_records": 2676225,
+  "actual_output_records": 2676225,
+  "correctness": true,
+  "shuffle_bytes": 566636,
+  "spilled_records": 50000,
+  "cpu_time_ms": 19800,
+  "input_records": 35002,
+  "hdfs_output": "/bd13/zipf/results/repeated_hadoop/test_zipf/salting/measured_04",
+  "log_file": "results/evaluation/repeated_hadoop/test_zipf/salting/measured_04.log"
+}

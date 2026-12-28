@@ -1,0 +1,33 @@
+platform,dataset,strategy,mean_seconds,median_seconds,stddev_seconds,correctness_all_runs,selector_choice,fastest_observed,selector_regret_percent,timing_metric,notes
+hadoop,test_moderate,BROADCAST,17.674237168800026,17.405302486000437,0.5547461224318236,True,False,True,80.1045,wall_clock_seconds,Final wall-clock comparison; cost_models workers=4 selects HYBRID (workers=1 selects BROADCAST with 0.0% regret)
+hadoop,test_moderate,SALTING,30.781792900199797,30.46163090599657,0.9898439566446111,True,False,False,80.1045,wall_clock_seconds,Final wall-clock comparison from repeated_hadoop wall_time_seconds
+hadoop,test_moderate,RANGE,25.244671628397192,25.17991930199787,1.3277142119730745,True,False,False,80.1045,wall_clock_seconds,Corrected RANGE wall-clock comparison (range_max_keys=100; imbalance 2.9305 > 1.5)
+hadoop,test_moderate,HYBRID,31.48124650559985,31.347738856999058,0.8646479793383202,True,True,False,80.1045,wall_clock_seconds,Final wall-clock comparison; selected under workers=4 cost model (213103 < BROADCAST 313232)
+spark,test_moderate,BROADCAST,0.4318,0.4349,0.0298,True,True,True,0.0,spark_execution_seconds,Unchanged Spark benchmark (workers=1)
+spark,test_moderate,SALTING,1.8911,1.912,0.0453,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark
+spark,test_moderate,RANGE,3.5195,3.5321,0.1117,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark (RANGE model imbalance 2.9305 with range_max_keys=100)
+spark,test_moderate,HYBRID,1.9723,1.9709,0.0739,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark
+hadoop,test_zipf,BROADCAST,17.8368,17.978,0.5681775250746899,True,True,True,0.0,historical_hadoop_execution_seconds,Historical run (not rebenchmarked post-fix; K-prefixed keys unaffected by substring(1) bug; wall-clock mean=20.002s median=20.136s)
+hadoop,test_zipf,SALTING,31.1502,31.165,0.8498392200881302,True,False,False,0.0,historical_hadoop_execution_seconds,Historical run (not rebenchmarked post-fix; wall-clock mean=33.363s median=33.400s)
+hadoop,test_zipf,RANGE,30.3422,30.365,0.7094446419559456,True,False,False,0.0,historical_hadoop_execution_seconds,Historical run (not rebenchmarked post-fix; K-prefixed keys unaffected; wall-clock mean=32.517s median=32.499s)
+hadoop,test_zipf,HYBRID,30.263,30.395,0.8429747920311731,True,False,False,0.0,historical_hadoop_execution_seconds,Historical run (not rebenchmarked post-fix; wall-clock mean=32.411s median=32.571s)
+spark,test_zipf,BROADCAST,0.4769,0.4785,0.0129,True,True,True,0.0,spark_execution_seconds,Unchanged Spark benchmark (workers=1)
+spark,test_zipf,SALTING,1.9707,1.9185,0.1858,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark
+spark,test_zipf,RANGE,8.8175,8.8094,0.4484,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark
+spark,test_zipf,HYBRID,2.0761,2.0553,0.2818,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark
+hadoop,nyc_sample_10k,BROADCAST,14.965374148599949,15.110492100000556,0.3609392041308462,True,True,True,0.0,wall_clock_seconds,Final wall-clock comparison (workers=4 cost model selects BROADCAST with 0.0% regret)
+hadoop,nyc_sample_10k,SALTING,26.74984225599983,26.29800608699952,1.2150942226666872,True,False,False,0.0,wall_clock_seconds,Final wall-clock comparison from repeated_hadoop wall_time_seconds
+hadoop,nyc_sample_10k,RANGE,29.87802835500188,28.40076575800049,4.2702931946594305,True,False,False,0.0,wall_clock_seconds,Corrected RANGE wall-clock comparison (range_max_keys=266 numeric fix; all 5 runs retained incl. 37.325s run; imb=1.6738 > 1.5)
+hadoop,nyc_sample_10k,HYBRID,26.711038725599792,26.74984726799812,0.5161563097117782,True,False,False,0.0,wall_clock_seconds,Final wall-clock comparison from repeated_hadoop wall_time_seconds
+spark,nyc_sample_10k,BROADCAST,0.4852,0.486,0.0479,True,True,True,0.0,spark_execution_seconds,Unchanged Spark benchmark (workers=1)
+spark,nyc_sample_10k,SALTING,2.0391,2.0286,0.0325,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark
+spark,nyc_sample_10k,RANGE,5.8417,5.7432,0.2715,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark (RANGE model imbalance 1.6738 with range_max_keys=266)
+spark,nyc_sample_10k,HYBRID,2.1605,2.1214,0.1974,True,False,False,0.0,spark_execution_seconds,Unchanged Spark benchmark
+hadoop,sf_0.01,BROADCAST,14.677529295800014,15.01660353699981,0.5465872077285875,True,True,True,0.0,wall_clock_seconds,TPC-H SF 0.01; five measured runs; selector and fastest strategy agree.
+hadoop,sf_0.01,SALTING,27.14607026779986,27.234608059999573,0.8775549849531175,True,False,False,0.0,wall_clock_seconds,TPC-H SF 0.01; five measured runs; selector and fastest strategy agree.
+hadoop,sf_0.01,RANGE,25.857898661200032,26.17285509400017,0.48577006753366403,True,False,False,0.0,wall_clock_seconds,TPC-H SF 0.01; five measured runs; selector and fastest strategy agree.
+hadoop,sf_0.01,HYBRID,26.398059642599947,26.221125105999818,0.8191976380596881,True,False,False,0.0,wall_clock_seconds,TPC-H SF 0.01; five measured runs; selector and fastest strategy agree.
+spark,sf_0.01,BROADCAST,0.6098,0.6235,0.0358,True,True,True,0.0,spark_execution_seconds,TPC-H SF 0.01; five measured runs; selector and fastest strategy agree.
+spark,sf_0.01,SALTING,2.1899,2.1964,0.1252,True,False,False,0.0,spark_execution_seconds,TPC-H SF 0.01; five measured runs; selector and fastest strategy agree.
+spark,sf_0.01,RANGE,3.8472,3.879,0.156,True,False,False,0.0,spark_execution_seconds,TPC-H SF 0.01; five measured runs; selector and fastest strategy agree.
+spark,sf_0.01,HYBRID,2.1558,2.111,0.1322,True,False,False,0.0,spark_execution_seconds,TPC-H SF 0.01; five measured runs; selector and fastest strategy agree.

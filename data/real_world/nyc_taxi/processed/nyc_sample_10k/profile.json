@@ -1,0 +1,108 @@
+{
+    "table_A.csv": {
+        "file": "table_A.csv",
+        "total_records": 10000,
+        "distinct_keys": 150,
+        "average_frequency": 66.6667,
+        "maximum_frequency": 553,
+        "maximum_to_average_ratio": 8.295,
+        "standard_deviation": 117.0413,
+        "coefficient_of_variation": 1.7556,
+        "most_frequent_key": "161",
+        "top_10_keys": [
+            {
+                "key": "161",
+                "frequency": 553
+            },
+            {
+                "key": "237",
+                "frequency": 489
+            },
+            {
+                "key": "132",
+                "frequency": 485
+            },
+            {
+                "key": "236",
+                "frequency": 445
+            },
+            {
+                "key": "186",
+                "frequency": 384
+            },
+            {
+                "key": "142",
+                "frequency": 355
+            },
+            {
+                "key": "162",
+                "frequency": 349
+            },
+            {
+                "key": "230",
+                "frequency": 327
+            },
+            {
+                "key": "239",
+                "frequency": 323
+            },
+            {
+                "key": "138",
+                "frequency": 317
+            }
+        ]
+    },
+    "table_B.csv": {
+        "file": "table_B.csv",
+        "total_records": 10000,
+        "distinct_keys": 199,
+        "average_frequency": 50.2513,
+        "maximum_frequency": 500,
+        "maximum_to_average_ratio": 9.95,
+        "standard_deviation": 90.823,
+        "coefficient_of_variation": 1.8074,
+        "most_frequent_key": "236",
+        "top_10_keys": [
+            {
+                "key": "236",
+                "frequency": 500
+            },
+            {
+                "key": "237",
+                "frequency": 429
+            },
+            {
+                "key": "161",
+                "frequency": 362
+            },
+            {
+                "key": "142",
+                "frequency": 329
+            },
+            {
+                "key": "170",
+                "frequency": 327
+            },
+            {
+                "key": "141",
+                "frequency": 319
+            },
+            {
+                "key": "162",
+                "frequency": 301
+            },
+            {
+                "key": "230",
+                "frequency": 300
+            },
+            {
+                "key": "239",
+                "frequency": 291
+            },
+            {
+                "key": "68",
+                "frequency": 250
+            }
+        ]
+    }
+}

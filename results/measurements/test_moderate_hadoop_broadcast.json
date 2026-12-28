@@ -1,0 +1,13 @@
+{
+  "platform": "hadoop",
+  "dataset": "data/test_moderate",
+  "strategy": "BROADCAST",
+  "execution_time_seconds": 18.096,
+  "expected_output_records": 371380,
+  "actual_output_records": 371380,
+  "correctness": true,
+  "shuffle_bytes": 0,
+  "spilled_records": 0,
+  "cpu_time_ms": 2590,
+  "input_records": 5001
+}

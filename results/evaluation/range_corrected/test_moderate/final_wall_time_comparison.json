@@ -1,0 +1,30 @@
+{
+  "BROADCAST": {
+    "mean": 17.674237168800026,
+    "median": 17.405302486000437,
+    "stddev": 0.5547461224318236,
+    "shuffle_bytes": null,
+    "spilled_records": 0
+  },
+  "SALTING": {
+    "mean": 30.781792900199797,
+    "median": 30.46163090599657,
+    "stddev": 0.9898439566446111,
+    "shuffle_bytes": 566636,
+    "spilled_records": 50000
+  },
+  "HYBRID": {
+    "mean": 31.48124650559985,
+    "median": 31.347738856999058,
+    "stddev": 0.8646479793383202,
+    "shuffle_bytes": 305996,
+    "spilled_records": 27002
+  },
+  "RANGE": {
+    "mean": 25.244671628397192,
+    "median": 25.17991930199787,
+    "stddev": 1.3277142119730745,
+    "shuffle_bytes": 226712,
+    "spilled_records": 20000
+  }
+}

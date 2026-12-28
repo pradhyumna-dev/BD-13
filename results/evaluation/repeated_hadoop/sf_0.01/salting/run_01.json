@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 1,
+  "platform": "hadoop",
+  "dataset": "data/tpch/processed/sf_0.01",
+  "strategy": "SALTING",
+  "execution_time_seconds": 22.319,
+  "wall_time_seconds": 26.444740851999995,
+  "expected_output_records": 60175,
+  "actual_output_records": 60175,
+  "correctness": true,
+  "shuffle_bytes": 7854894,
+  "spilled_records": 511400,
+  "cpu_time_ms": 13180,
+  "input_records": 330877,
+  "hdfs_output": "/bd13/tpch_sf_0.01/results/repeated_hadoop/sf_0.01/salting/measured_01",
+  "log_file": "results/evaluation/repeated_hadoop/sf_0.01/salting/measured_01.log"
+}

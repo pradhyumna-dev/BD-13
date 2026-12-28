@@ -1,0 +1,15 @@
+{
+    "dataset": "NYC Yellow Taxi Trip Records - January 2024",
+    "source": "data/real_world/nyc_taxi/raw/yellow_tripdata_2024-01.parquet",
+    "sample_size_per_table": 10000,
+    "random_seed": 42,
+    "sampling_method": "Independent random samples",
+    "join_key": "Taxi Zone Location ID",
+    "table_A_key": "PULocationID",
+    "table_B_key": "DOLocationID",
+    "payload": "trip_distance",
+    "expected_join_records": 2266944,
+    "common_keys": 137,
+    "table_A_records": 10000,
+    "table_B_records": 10000
+}

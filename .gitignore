@@ -1,0 +1,57 @@
+# Python bytecode & caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Compiled Java classes (preserve runnable JAR: src/hadoop/jars/bd13-skew-joins.jar)
+*.class
+src/hadoop/classes/
+!src/hadoop/jars/bd13-skew-joins.jar
+
+# Temporary logs and scratch artifacts (preserve benchmark evidence logs under results/)
+*.log
+!results/**/*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.cache/
+.sparkStaging/
+derby.log
+metastore_db/
+spark-warehouse/
+hs_err_pid*.log
+replay_pid*.log
+
+# Jupyter / OS metadata
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+/tools/tpch-kit/
+
+# Raw datasets (download separately; processed samples are included)
+data/real_world/nyc_taxi/raw/
+data/tpch/raw/
+
+# Spark event logs
+results/spark-events/
+
+# Temporary backups
+*.bak_*

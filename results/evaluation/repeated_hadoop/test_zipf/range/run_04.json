@@ -1,0 +1,18 @@
+{
+  "phase": "measured",
+  "run": 4,
+  "platform": "hadoop",
+  "dataset": "data/test_zipf",
+  "strategy": "RANGE",
+  "execution_time_seconds": 30.276,
+  "wall_time_seconds": 32.44405473200095,
+  "expected_output_records": 2676225,
+  "actual_output_records": 2676225,
+  "correctness": true,
+  "shuffle_bytes": 226712,
+  "spilled_records": 20000,
+  "cpu_time_ms": 14220,
+  "input_records": 20002,
+  "hdfs_output": "/bd13/zipf/results/repeated_hadoop/test_zipf/range/measured_04",
+  "log_file": "results/evaluation/repeated_hadoop/test_zipf/range/measured_04.log"
+}
